@@ -1,0 +1,7 @@
+libreoffice-writer-nogui
+fontconfig
+fonts-crosextra-carlito
+fonts-freefont-ttf
+tesseract-ocr
+tesseract-ocr-fra
+tesseract-ocr-eng

@@ -1,0 +1,4 @@
+streamlit
+pypdfium2
+pillow
+pytesseract
